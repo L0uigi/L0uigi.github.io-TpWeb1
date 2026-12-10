@@ -1,0 +1,191 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+html{
+    background-image: url(../img/magasinGuitare.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* height: 100%; */
+}
+
+header{
+    position: fixed;
+    top:0px;
+    right:0px;
+    width:100%;
+    
+
+}
+.banner{
+    height: 100px;
+     background-color: rgba(0, 0, 0, 70%);
+    background-image: url(../img/logo.jpg);
+    background-position: top left;
+    background-repeat: no-repeat;
+    background-size: 5%;
+
+    a{
+        color: #ffcf4b;
+        font-family: "Playfair Display", serif;
+        font-size: 1.2rem;
+        padding-left: 100px;
+        padding-top:5px;
+        text-decoration: none;
+    }
+    p{
+        
+        color: #ffcf4b;
+        font-family: "Playfair Display", serif;
+        padding-left: 100px;
+        padding-top:10px;
+        text-decoration: none;
+    }
+}
+nav ul{
+    
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    gap: 75px;
+    a{
+        
+        text-decoration: none;
+        color: #ffcf4b;
+        min-width: 100px;
+    }
+}
+
+nav{
+    
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: italic;
+    background-color: rgba(0, 0, 0, 70%);
+    font-size: 1.4rem;
+}
+
+.container{
+    box-shadow: 0 0 25px black;
+    margin: 50px;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 70%);
+}
+
+.container > div{
+    width: 25vw;
+    height: 50vh;
+
+    p{
+        background-color: white;
+        text-align: center;
+        font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: italic;
+    width: 70%;
+    }
+
+    img{
+        width: 70%;
+        height: 80%;
+        &:hover{
+        opacity: 0.6;
+        box-shadow: 0 0 10px black;
+    
+    }
+}
+}
+
+main{
+    margin-top:200px;
+}
+main h2{
+   font-family: "Playfair Display", serif;
+   font-weight: 600;
+   font-size: 50px;
+   font-style: italic;
+    height: 100px;
+    text-align: center;
+    padding-top: 100px;
+    color:white;
+}
+
+footer{
+    background-color: black;
+    height:50px;
+    padding: 50px;
+    margin-top:100vh;
+    p{
+        text-align: center;
+        color: white;
+    }
+}
+
+.hero{
+    background-color: rgba(0, 0, 0, 70%);
+    border:1p solid blue;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin:40px;
+    p{
+        text-align: center;
+        color: white;
+        padding: 20px;
+    }
+    img{
+        margin-left:32vw;
+    }
+}
+
+#body-Atelier{
+    background-color: rgba(0, 0, 0, 70%);
+    padding-top:100px;
+    text-align: center;
+    color:white;
+    height: 200px;
+}
+
+#Accessoires{
+    display:flex;
+    height:90vh;
+}
+
+.container-Accessoire{
+    background-color:rgba(0, 0, 0, 70%);
+    width:70vw;
+    color:white;
+    text-align: center;
+    
+}
+
+.side-Accessoire{
+    justify-content: flex-start;
+    background-color: rgba(0, 0, 0, 70%);
+    display:flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap:10px;
+    margin-left:165px;
+    width: 20vw;
+    
+}
+
+.side-Accessoire div{
+    color:white;
+    text-align: center;
+    img{
+        width: 200px;
+        margin-top:10px;
+    }
+}
+
+
+
+
