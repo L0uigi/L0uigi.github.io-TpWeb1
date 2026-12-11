@@ -23,7 +23,7 @@ header{
 }
 .banner{
     height: 100px;
-    background-color: rgba(0, 0, 0, 70%);
+    background-color: rgba(0, 0, 0, 90%);
     background-image: url(../img/logo.jpg);
     background-position: left center;
     background-repeat: no-repeat;
@@ -66,7 +66,7 @@ nav{
     font-family: "Playfair Display", serif;    
     font-weight: 600;
     font-style: italic;
-    background-color: rgba(0, 0, 0, 70%);
+    background-color: rgba(0, 0, 0, 90%);
     font-size: 1.4rem;
 }
 
