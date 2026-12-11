@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
 *{
     margin:0;
     padding:0;
@@ -7,7 +9,8 @@ html{
     background-image: url(../img/magasinGuitare.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    /* height: 100%; */
+    font-family: "Playfair Display", serif;
+    
 }
 
 header{
@@ -20,18 +23,18 @@ header{
 }
 .banner{
     height: 100px;
-     background-color: rgba(0, 0, 0, 70%);
+    background-color: rgba(0, 0, 0, 70%);
     background-image: url(../img/logo.jpg);
-    background-position: top left;
+    background-position: left center;
     background-repeat: no-repeat;
-    background-size: 5%;
-
+    background-size: contain;
+    padding-top: 20px;
     a{
         color: #ffcf4b;
         font-family: "Playfair Display", serif;
         font-size: 1.2rem;
-        padding-left: 100px;
-        padding-top:5px;
+        padding-left: 200px;
+        padding-top:10px;
         text-decoration: none;
     }
     p{
@@ -60,8 +63,7 @@ nav ul{
 
 nav{
     
-    font-family: "Playfair Display", serif;
-    font-optical-sizing: auto;
+    font-family: "Playfair Display", serif;    
     font-weight: 600;
     font-style: italic;
     background-color: rgba(0, 0, 0, 70%);
@@ -72,29 +74,34 @@ nav{
     box-shadow: 0 0 25px black;
     margin: 50px;
     display: grid;
+    grid-template-columns: repeat(3,25vw);
     justify-content: center;
-    grid-template-columns: 1fr 1fr 1fr;
     gap: 10px;
     background-color: rgba(0, 0, 0, 70%);
+    width: 100%;
+    
 }
 
 .container > div{
     width: 25vw;
     height: 50vh;
+    
+    display:grid;
 
     p{
-        background-color: white;
+        color:white;
+        padding-top: 50px;
+        background-color: black;
         text-align: center;
         font-family: "Playfair Display", serif;
-    font-optical-sizing: auto;
-    font-weight: 600;
-    font-style: italic;
-    width: 70%;
+        font-weight: 600;
+        font-style: italic;
+        width: 70%;
     }
 
     img{
         width: 70%;
-        height: 80%;
+        height: 100%;
         &:hover{
         opacity: 0.6;
         box-shadow: 0 0 10px black;
