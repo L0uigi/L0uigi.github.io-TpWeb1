@@ -18,7 +18,7 @@ header{
     top:0px;
     right:0px;
     width:100%;
-    
+    z-index: 10;
 
 }
 .banner{
@@ -50,14 +50,22 @@ nav ul{
     
     list-style-type: none;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     padding: 5px;
     gap: 75px;
     a{
-        
         text-decoration: none;
         color: #ffcf4b;
         min-width: 100px;
+
+
+    &:hover{
+        animation-name: naviguateur;
+        animation-duration: 4s;
+        animation-direction:normal;
+        animation-iteration-count: infinite;
+        }
     }
 }
 
@@ -68,8 +76,26 @@ nav{
     font-style: italic;
     background-color: rgba(0, 0, 0, 90%);
     font-size: 1.4rem;
+    
 }
 
+@keyframes naviguateur{
+            0% {
+                color:white;
+            }
+            40%{
+                color:#ffcf4b;
+            }
+            50%{
+                color:white;
+            }
+            70%{
+                color:#ffcf4b;
+            }
+            100%{
+                color:white;
+            }
+}
 .container{
     box-shadow: 0 0 25px black;
     margin: 50px;
@@ -126,12 +152,20 @@ main h2{
 
 footer{
     background-color: black;
-    height:50px;
-    padding: 50px;
+    height:200px;
     margin-top:100vh;
+    display:flex;
+
+    div{
+        border: 1px solid white;
+        width: 33vw;
+        height: 75px;
+        margin-top:55px;
+    }
     p{
         text-align: center;
         color: white;
+        padding-top: 10px;
     }
 }
 
@@ -147,7 +181,8 @@ footer{
         padding: 20px;
     }
     img{
-        margin-left:32vw;
+        display:block;
+        margin: 0 auto;
     }
 }
 
@@ -192,6 +227,8 @@ footer{
         margin-top:10px;
     }
 }
+
+
 
 
 
