@@ -205,6 +205,16 @@ footer{
     color:white;
     text-align: center;
     
+    div{
+        justify-content: center;
+        display:flex;
+        gap: 50px;
+        img{
+            width: 100px;
+            
+        }
+    }
+    
 }
 
 .side-Accessoire{
