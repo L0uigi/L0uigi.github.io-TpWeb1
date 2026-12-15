@@ -5,6 +5,13 @@
     padding:0;
 }
 
+:root {
+  --dorée: #ffcf4b;
+  --texteBlanc: white;
+  --texteLiens: blue;
+  --anim1: violet;
+  --anim2: red;
+}
 html{
     background-image: url(../img/magasinGuitare.jpg);
     background-repeat: no-repeat;
@@ -30,8 +37,9 @@ header{
     background-size: contain;
     padding-top: 20px;
     a{
-        color: #ffcf4b;
+        color: var(--dorée);
         font-family: "Playfair Display", serif;
+        font-weight:bold;
         font-size: 1.2rem;
         padding-left: 200px;
         padding-top:10px;
@@ -39,7 +47,7 @@ header{
     }
     p{
         
-        color: #ffcf4b;
+        color: var(dorée);
         font-family: "Playfair Display", serif;
         padding-left: 100px;
         padding-top:10px;
@@ -56,7 +64,7 @@ nav ul{
     gap: 75px;
     a{
         text-decoration: none;
-        color: #ffcf4b;
+        color: var(dorée);
         min-width: 100px;
 
 
@@ -70,7 +78,7 @@ nav ul{
 }
 
 nav{
-    
+    color:var(--dorée);
     font-family: "Playfair Display", serif;    
     font-weight: 600;
     font-style: italic;
@@ -115,7 +123,7 @@ nav{
     display:grid;
 
     p{
-        color:white;
+        color:var(--texteBlanc);
         padding-top: 50px;
         background-color: black;
         text-align: center;
@@ -140,31 +148,42 @@ main{
     margin-top:200px;
 }
 main h2{
-   font-family: "Playfair Display", serif;
+   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
    font-weight: 600;
    font-size: 50px;
    font-style: italic;
     height: 100px;
     text-align: center;
     padding-top: 100px;
-    color:white;
+    color:var(--texteBlanc)
 }
 
 footer{
     background-color: black;
-    height:200px;
-    margin-top:100vh;
+    height:300px;
+    margin-top:10vh;
     display:flex;
-
+    flex-wrap: wrap;
+    justify-content: center;
+    & > div:nth-child(4){
+        flex-grow: 1;
+    }
     div{
         border: 1px solid white;
         width: 33vw;
         height: 75px;
         margin-top:55px;
+        display:flex;
+        flex-direction:column;
+        a{
+            color:var(--texteLiens);
+            text-decoration: underline;
+            margin-left:10px;
+        }
     }
     p{
         text-align: center;
-        color: white;
+        color: var(--texteBlanc);
         padding-top: 10px;
     }
 }
@@ -175,9 +194,17 @@ footer{
     text-shadow: 1px 1px 5px rgba(0,0,0,0.1);
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     margin:40px;
+    h2{
+        transition: opacity 500ms, font-size 1s;
+        &:hover{
+            opacity:0.5;
+            color:var(--dorée);
+            font-size: 40px;
+        }
+    }
     p{
         text-align: center;
-        color: white;
+        color: var(--texteBlanc);
         padding: 20px;
     }
     img{
@@ -192,8 +219,30 @@ footer{
     text-align: center;
     color:white;
     height: 200px;
+    
+    animation-name: contact;
+    animation-duration:3s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
 }
 
+.full-grid{
+    display:grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    header{
+        position:sticky;
+    }
+    main{
+        margin-top:40px;
+    }
+    footer{
+        margin-top:0;
+    }
+    .container{
+        width: auto;
+    }
+}
 #Accessoires{
     display:flex;
     height:90vh;
@@ -205,12 +254,17 @@ footer{
     color:white;
     text-align: center;
     
-    div{
+    > div{
         justify-content: center;
         display:flex;
         gap: 50px;
         img{
-            width: 100px;
+            width: 150px;
+            height: 200px;
+            transition:opacity 500ms;
+            &:hover{
+                opacity:0.5;
+            }
             
         }
     }
@@ -218,6 +272,8 @@ footer{
 }
 
 .side-Accessoire{
+    position:relative;
+    top:100px;
     justify-content: flex-start;
     background-color: rgba(0, 0, 0, 70%);
     display:flex;
@@ -226,7 +282,14 @@ footer{
     gap:10px;
     margin-left:165px;
     width: 20vw;
-    
+
+    h3{
+        color:#ffcf4b;
+        text-align: center;
+    }
+    & > div:nth-child(5){
+        margin-top:10vh;
+    }
 }
 
 .side-Accessoire div{
@@ -237,6 +300,81 @@ footer{
         margin-top:10px;
     }
 }
+.side-Accessoire table{
+    margin:0 auto;
+    background-color: var(--texteBlanc);
+    color:var(--dorée);
+}
+
+.reparateurs{
+    display:flex;
+    img{
+        height:200px;
+    }
+}
+
+.pros{
+    display:flex;
+    flex-wrap: wrap;
+    gap:50px;
+    justify-content: center;
+    div{
+       
+        img{
+            display:block;
+            height:600px;
+            width: 600px;
+        }
+    }
+
+}
+
+@keyframes naviguateur{
+            0% {
+                color:var(--texteBlanc);
+            }
+            40%{
+                color:var(--dorée);
+            }
+            50%{
+                color:var(--texteBlanc);
+            }
+            70%{
+                color:var(--dorée);
+            }
+            100%{
+                color:var(--texteBlanc);
+            }
+}
+
+@keyframes contact {
+    0% {
+                color:var(--anim1);
+
+            }
+            40%{
+                color:var(--anim2);
+            }
+            50%{
+                color:var(--anim1);
+                font-size:30px;
+            }
+            70%{
+                color:var(--anim2);
+            }
+            100%{
+                color:var(--anim1);
+            }
+    
+}
+@media (min-width:768px){
+
+}
+
+@media (min-width:1200px){
+
+}
+
 
 
 
